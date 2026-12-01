@@ -27,4 +27,4 @@ pip install pandas openpyxl
 cd data && python ../check_tags.py
 ```
 
-Tools: Claude (AI assistant) drafted the counting script and helped draft the write-up. The labelling rules and synonym decisions were reviewed by me, and I spot-checked rows against the JDs.
+Tools: Claude (AI assistant) wrote the counting script and drafted the write-up. I reviewed the rules, the labels and the numbers.
